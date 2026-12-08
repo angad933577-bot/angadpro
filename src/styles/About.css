@@ -95,7 +95,7 @@
 
 .profile-photos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 180px));
+  grid-template-columns: repeat(2, minmax(0, 240px));
   gap: 16px;
   margin: 20px 0;
 }

@@ -59,24 +59,26 @@
   align-items: center;
 }
 
-.work-project-photos {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: 16px;
-}
-
 .work-portrait {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 45vh;
+  max-height: 52vh;
   object-fit: contain;
   border-radius: 12px;
 }
 
-.work-project-photos .work-portrait {
-  max-height: 25vh;
+.work-horizontal .work-box:has(> .work-portrait):not(.work-photos) {
+  width: 680px;
+}
+
+.work-horizontal .work-box:not(.work-photos) > .work-portrait {
+  max-height: 36vh;
+  min-height: 0;
+}
+
+.work-horizontal .work-flex .work-photos {
+  width: 720px;
 }
 
 .work-flex::before,

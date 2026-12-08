@@ -58,10 +58,7 @@ const Work = () => {
                 {!p.link && <p>Archived local build — preview only</p>}
               </div>
               {p.id === "06" ? (
-                <div className="work-project-photos">
-                  <WorkImage image={p.image} alt={p.alt} link={p.link} />
-                  <img className="work-portrait" src="/images/angad-yadav-02.jpg" alt="Angad Yadav" width="1392" height="928" loading="lazy" />
-                </div>
+                <img className="work-portrait" src="/images/angad-yadav-02.jpg" alt="Angad Yadav" width="1392" height="928" loading="lazy" />
               ) : (
                 <WorkImage image={p.image} alt={p.alt} link={p.link} />
               )}
