@@ -9,7 +9,7 @@ const Cta = () => (
     <h2 id="cta-title">
       Have an idea for AI, automation or a <span>web app</span>?
     </h2>
-    <a className="cta-button" href="mailto:saurabhprpgrammer94@gmail.com" data-cursor="disable">
+    <a className="cta-button" href="mailto:angad933577@gmail.com" data-cursor="disable">
       Email me <MdArrowOutward aria-hidden="true" />
     </a>
   </section>

@@ -48,17 +48,17 @@ const Navbar = () => {
     <>
       {/* Outside the header on purpose: a blend mode can only see the page behind it
           if no ancestor forms its own stacking context. */}
-      <a href="/#" className="brand-logo" data-cursor="disable" aria-label="Saurabh Patel, home">
+      <a href="/#" className="brand-logo" data-cursor="disable" aria-label="Angad Yadav, home">
         <Logo className="navbar-logo" />
       </a>
       <header className="header" role="banner">
         <a
-          href="mailto:saurabhprpgrammer94@gmail.com"
+          href="mailto:angad933577@gmail.com"
           className="navbar-connect"
           data-cursor="disable"
-          aria-label="Email Saurabh Patel"
+          aria-label="Email Angad Yadav"
         >
-          saurabhprpgrammer94@gmail.com
+          angad933577@gmail.com
         </a>
         <nav aria-label="Primary">
           <ul>

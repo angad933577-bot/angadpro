@@ -11,12 +11,12 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:saurabhprpgrammer94@gmail.com" data-cursor="disable">
-                saurabhprpgrammer94@gmail.com
+              <a href="mailto:angad933577@gmail.com" data-cursor="disable">
+                angad933577@gmail.com
               </a>
             </p>
             <h4>Location</h4>
-            <p>Ambedkar Nagar, Uttar Pradesh, India. Open to software roles and client projects.</p>
+            <p>Deoria Pandit, Uttar Pradesh, India. Open to software roles and client projects.</p>
           </div>
           <div className="contact-box">
             <h4>Social</h4>
@@ -41,7 +41,7 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Portfolio of <br /> <span>Saurabh Patel</span>
+              Portfolio of <br /> <span>Angad Yadav</span>
             </h2>
             <h5>
               <MdCopyright /> {new Date().getFullYear()}
