@@ -57,12 +57,18 @@ const Work = () => {
                 {p.github && <a href={p.github} target="_blank" rel="noopener noreferrer" data-cursor="disable">View source on GitHub ↗</a>}
                 {!p.link && <p>Archived local build — preview only</p>}
               </div>
-              <WorkImage image={p.image} alt={p.alt} link={p.link} />
+              {p.id === "06" ? (
+                <div className="work-project-photos">
+                  <WorkImage image={p.image} alt={p.alt} link={p.link} />
+                  <img className="work-portrait" src="/images/angad-yadav-02.jpg" alt="Angad Yadav" width="1392" height="928" loading="lazy" />
+                </div>
+              ) : (
+                <WorkImage image={p.image} alt={p.alt} link={p.link} />
+              )}
             </div>
           ))}
           <div className="work-box work-photos">
-            <img src="/images/angad-yadav-02.jpg" alt="Angad Yadav, photo 3" width="1392" height="928" loading="lazy" />
-            <img src="/images/angad-yadav-03.jpg" alt="Angad Yadav, photo 4" width="1600" height="1443" loading="lazy" />
+            <img className="work-portrait" src="/images/angad-yadav-03.jpg" alt="Angad Yadav" width="1600" height="1443" loading="lazy" />
           </div>
         </div>
       </div>

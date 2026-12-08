@@ -56,17 +56,27 @@
 }
 
 .work-flex .work-photos {
+  align-items: center;
+}
+
+.work-project-photos {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-content: start;
+  align-items: center;
   gap: 16px;
 }
 
-.work-photos img {
+.work-portrait {
   display: block;
   width: 100%;
   height: auto;
+  max-height: 45vh;
+  object-fit: contain;
   border-radius: 12px;
+}
+
+.work-project-photos .work-portrait {
+  max-height: 25vh;
 }
 
 .work-flex::before,

@@ -14,7 +14,7 @@ const About = () => (
           <img key={src} className="profile-photo" src={src} alt={`Angad Yadav, photo ${index + 1}`} width="180" height="180" loading="lazy" />
         ))}
       </div>
-      <p className="para">I am Angad, a software developer from Deoria Pandit. I build full-stack applications and explore email automation with n8n. I’m planning Taarloom OS, an AI operating system. One problem I want to explore is how an assistant can resume a task across apps after an interruption and tell which actions have already succeeded.</p>
+      <p className="para">I am Angad Yadav, a software developer from Deoria Pandit. I build full-stack applications and explore email automation with n8n. I’m planning Taarloom OS, an AI operating system. One problem I want to explore is how an assistant can resume a task across apps after an interruption and tell which actions have already succeeded.</p>
       <p className="para">Live websites I’ve worked on include{" "}
         <a href="https://shikshase.com">ShikshaSe.com</a>,{" "}
         <a href="https://wedecor4u.com">wedecor4u.com</a>, and{" "}
