@@ -1,9 +1,21 @@
 import "../../styles/About.css";
+
+const profilePhotos = [
+  "/images/angad-yadav.jpg",
+  "/images/angad-yadav-01.jpg",
+  "/images/angad-yadav-02.jpg",
+  "/images/angad-yadav-03.jpg",
+];
+
 const About = () => (
   <div className="about-section" id="about">
     <div className="about-me">
       <h3 className="title">About Me</h3>
-      <img className="profile-photo" src="/images/angad-yadav.jpg" alt="Angad Yadav" width="120" height="120" loading="lazy" />
+      <div className="profile-photos">
+        {profilePhotos.map((src, index) => (
+          <img key={src} className="profile-photo" src={src} alt={`Angad Yadav, photo ${index + 1}`} width="100" height="100" loading="lazy" />
+        ))}
+      </div>
       <p className="para">I am Angad, a software developer from Deoria Pandit. I build full-stack applications and explore email automation with n8n. I’m planning Taarloom OS, an AI operating system. One problem I want to explore is how an assistant can resume a task across apps after an interruption and tell which actions have already succeeded.</p>
       <p className="para">Live websites I’ve worked on include{" "}
         <a href="https://shikshase.com">ShikshaSe.com</a>,{" "}
