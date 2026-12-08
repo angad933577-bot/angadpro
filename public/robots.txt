@@ -13,5 +13,3 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
-
-Sitemap: https://saurabhpatel.vercel.app/sitemap.xml

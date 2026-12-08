@@ -1,5 +1,5 @@
 import { MdArrowOutward, MdCopyright } from "react-icons/md";
-import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
+import { FaGithub } from "react-icons/fa6";
 import "../../styles/Contact.css";
 
 const Contact = () => {
@@ -21,22 +21,13 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Social</h4>
             <a
-              href="https://github.com/SaurabhPatelProgrammer"
+              href="https://github.com/angad933577-bot"
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="disable"
               className="contact-social"
             >
               <FaGithub aria-hidden="true" /> Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/saurabh-verma-49bb8a28b"
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              <FaLinkedinIn aria-hidden="true" /> Linkedin <MdArrowOutward />
             </a>
           </div>
           <div className="contact-box">
