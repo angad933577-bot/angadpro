@@ -55,6 +55,20 @@
   flex-direction: column-reverse;
 }
 
+.work-flex .work-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 16px;
+}
+
+.work-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
 .work-flex::before,
 .work-flex::after {
   content: "";

@@ -60,6 +60,10 @@ const Work = () => {
               <WorkImage image={p.image} alt={p.alt} link={p.link} />
             </div>
           ))}
+          <div className="work-box work-photos">
+            <img src="/images/angad-yadav-02.jpg" alt="Angad Yadav, photo 3" width="1392" height="928" loading="lazy" />
+            <img src="/images/angad-yadav-03.jpg" alt="Angad Yadav, photo 4" width="1600" height="1443" loading="lazy" />
+          </div>
         </div>
       </div>
     </div>
