@@ -95,7 +95,7 @@
 
 .profile-photos {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 240px));
+  grid-template-columns: repeat(2, minmax(0, 320px));
   gap: 16px;
   margin: 20px 0;
 }
@@ -107,6 +107,12 @@
   aspect-ratio: 1;
   object-fit: cover;
   object-position: top;
-  border-radius: 50%;
+  border-radius: 0;
   border: 2px solid var(--accentColor);
+}
+
+@media only screen and (max-width: 480px) {
+  .profile-photos {
+    grid-template-columns: minmax(0, 320px);
+  }
 }
